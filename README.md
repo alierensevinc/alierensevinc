@@ -40,13 +40,8 @@ I actively design, build, and ship consumer mobile apps and games across **iOS**
 Explore all of my live apps directly on the stores:
 
 <p align="left">
-  <a href="https://apps.apple.com/tr/developer/ali-eren-sevinc/id1751933016" target="_blank">
-    <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="View my apps on the App Store" height="48">
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://play.google.com/store/apps/developer?id=alierensevinc" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="View my apps on Google Play" height="48">
-  </a>
+  <a href="https://apps.apple.com/tr/developer/ali-eren-sevinc/id1751933016"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="View my apps on the App Store" width="160"></a>
+  <a href="https://play.google.com/store/apps/developer?id=alierensevinc"><img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="View my apps on Google Play" width="160"></a>
 </p>
 
 ---
@@ -54,12 +49,12 @@ Explore all of my live apps directly on the stores:
 ### 🛠️ Tech Stack & Tools
 
 <p align="left">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
   <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native">
   <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo">
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
-  <img src="https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white" alt="Redux">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+  <br>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
   <img src="https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white" alt="iOS">
   <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android">
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
