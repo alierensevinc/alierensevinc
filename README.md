@@ -73,5 +73,5 @@ Explore all of my live apps directly on the stores:
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=alierensevinc&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Activity Graph" width="100%" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=alierensevinc&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Activity Graph" width="100%" />
 </p>
